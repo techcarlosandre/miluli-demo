@@ -5,9 +5,7 @@ Fluxos avançados de automação conversacional para WhatsApp e Instagram da esc
 ---
 
 ## 📷 Demonstração Visual e Acesso
-> **Nota:** O código-fonte deste projeto é proprietário e mantido de forma privada. Esta página serve como vitrine técnica, demonstração de arquitetura e usabilidade.
-
-*   🌐 **Acesse a aplicação rodando:** [Clique aqui para acessar o Deploy Ativo](https://portfolio.techcarlos.com.br)
+> **Nota:** O código-fonte deste projeto é proprietário e mantido de forma privada. Esta página serve como vitrine técnica, demonstração de arquitetura e usabilidade. Atualmente, a aplicação encontra-se offline e sem hospedagem ativa.
 
 ---
 
